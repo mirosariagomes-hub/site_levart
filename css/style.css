@@ -1,0 +1,97 @@
+.navbar {
+        color: var(--nav-dropdown-color);
+        padding: 10px 20px;
+        font-family: var(--nav-font);
+        font-size: 17px;
+        font-weight: 500;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        white-space: nowrap;
+        transition: 0.3s;
+        background: linear-gradient(to right, rgb(15,15,76), rgb(25, 25, 175));
+}
+.ofertas:hover{
+        cursor: pointer;
+        transform: scale(1.03);
+        transition: all 0.4s ease-in-out;
+}
+#acessouni{
+        font-size: 1.69rem;
+}
+#acessouni:hover{
+        text-shadow: lightblue 0px 0px 5px;
+
+}
+#login{
+        background-color: transparent;
+        border-radius: 10px;
+        border-width: 0;
+}
+#login:hover{
+        background-color: transparent;
+        box-shadow: black 0px 0px 6px;
+        transition: all 0.2s ease-in;      
+}
+#menu{
+        background-color: transparent;
+        border-radius: 10px;
+}
+#menu:hover{
+        background-color: transparent;
+        box-shadow: black 0px 0px 6px;
+        border-width:1px;
+        transition: all 0.2s ease-in;          
+}
+.logotipo-menu{
+        width: 4rem;
+        height:auto;
+}
+.logotipo-menu2{
+        width: 2rem;
+        height:auto;
+}
+.nav-item a:hover{
+         text-shadow: white 0px 0px 5px;
+}
+.img-car{
+        width: 40rem;
+        height: 20rem;
+        opacity: 70%;
+}
+.reserva{
+        background-color: rgba(50, 109, 199, 0.998);
+        padding: 0.6rem;
+        border-radius: 12px;
+        color: white;
+}
+.reserva:hover{
+        background-color: rgba(31, 123, 244, 0.869);
+        transition: all 0.2s ease-in;
+        box-shadow: black 0px 0px 5px;
+}
+.imgof{
+        width: 371px;
+        height: 247.41px;
+}
+.footer{
+        background: linear-gradient(to right, rgb(15,15,76), rgb(25, 25, 175));
+        color: white;
+}
+.card-banner {
+    cursor: pointer;
+    background-color: #fff;
+    transition: background-color 0.5s ease;
+    border-radius: 10px;
+}
+
+.card-banner:hover {
+    background-color: #5e74ee;
+    color: white !important;
+    transition: 0.5s;
+}
+h4 .offcanvas{
+        background: linear-gradient(to right, rgb(15,15,76), rgb(25, 25, 175));
+        color: #fff;
+
+}

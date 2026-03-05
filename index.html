@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="shortcut icon" href="./image/plane_icon.png" type="image/x-icon">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Ícones do Bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <!-- Código do AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <title>LEVART</title>
+</head>
+
+<header>
+  <nav class="navbar navbar-expand-lg py-4 px-2">
+    <a class="navbar-brand fw-bolder fs-2 text-white m-0 px-4" style="cursor: default;">LEVART<img class="logotipo-menu"
+          src="./image/plane_icon.png" alt="Logotipo"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText"
+        aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse ps-4" id="navbarText">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link text-light" href="#ofertas">&nbsp;Voos <i
+                class="bi bi-globe-americas-fill"></i></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-light" href="#ofertas">&nbsp;Ofertas <i class="bi bi-suitcase-fill"></i></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-light" href="#pacotes">Pacotes <i
+                class="bi bi-box-seam-fill"></i></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-light" href="#contato">Contato <i class="bi bi-telephone-fill"></i></a>
+          </li>
+        </ul>
+          <div class="nav-link justify-content-end">
+            <ul class="navbar-nav ">
+              <li class="nav-item"><button id="login" class="btn fw-bold text-light btn-outline-dark mx-2 px-3 py-2 my-sm-2"><i class="bi bi-person-circle"></i> Login</button></li>
+              <li class="nav-item"><button id="menu" class="btn fw-bold text-light btn-outilne-dark mx-2 px-3 py-2 my-sm-2" type="button" data-bs-toggle="offcanvas"
+        data-bs-target="#offcanvasWithBothOptions" aria-controls="offcanvasWithBothOptions">&nbsp;Menu&nbsp;</button></li>
+        <li class="nav-item"><button id="acessouni" class="btn text-light mx-2 px-2 py-1 my-sm-2" href="#acessouniversal"><i class="bi bi-universal-access-circle"></i></button></li>
+            </ul>
+    </div>
+      </div>
+      
+    
+  </nav>
+</header>
+<!-- Banner -->
+<section style="background-image: url(./image/aeroporto.png);">
+  <div class="container-fluid shadow py-3" style="background-color: rgba(0, 0, 0, 0.5);" id="banner">
+    <div class="container">
+      <div class="row py-5 mb-3" data-aos="fade-up">
+        <div class="col-lg-8 col-12 order-2 order-lg-1 my-5">
+          <h1 class="titulo-principal text-white"><strong>LEVART, a maior agência de São José dos Campos!</strong></h1>
+          <p class="my-3 text-white">
+            Nossa companhia aérea garante sua segurança e oferece grande variedade de roteiros turísticos e conforto em
+            todas as hospedagens! 
+          </p>
+          <br>
+          <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Busque mais opções" aria-label="Search" />
+            <button class="btn btn-outline-primary fw-semibold d-flex" type="submit">Pesquisar&nbsp; <i class="bi bi-search"></i></button>
+          </form>
+        </div>
+        <div class="col-lg-4 col-12 order-1 order-lg-2 py-3">
+          <img class="img-fluid ps-5 rounded-top-3" src="">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Offcanvas para o menu -->
+<div class="offcanvas offcanvas-start" data-bs-scroll="true" tabindex="-1" id="offcanvasWithBothOptions"
+  aria-labelledby="offcanvasWithBothOptionsLabel">
+  <div class="offcanvas-header">
+    <h4 class="offcanvas-title" id="offcanvasWithBothOptionsLabel">Menu</h4>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <p>Veja todas as opções diponíveis através do menu ou navegue pela página</p>
+  </div>
+</div>
+</header>
+
+<body>
+  <main class="p-5">
+    <section id="introducao">
+      <h2 class="fw-bold text-center">O que nós oferecemos a você na LEVART</h2>
+      <p class="text-center text-muted">Sua aventura começa aqui na LEVART, seu conforto é garantido sempre.</p>
+          <!-- Cards -->
+        <div class="row row-cols-1 row-cols-md-2 row-cols-xl-4 g-4 py-5" data-aos="fade-up">
+          <!-- Coluna 1 -->
+          <div class="col">
+            <div class="card-banner shadow h-100 border-0 text-primary-emphasis fw-bold">
+              <div class="card-body py-5 text-center">
+                <p class="h1"><i class="bi bi-shield-shaded"></i></p>
+                <h5>Viagens seguras</h5>
+              </div>
+            </div>
+          </div>
+          <!-- Coluna 2 -->
+          <div class="col">
+            <div class="card-banner shadow h-100 border-0 text-primary-emphasis fw-bold">
+              <div class="card-body py-5 text-center">
+                <p class="h1"><i class="bi bi-house-door"></i></p>
+                <h5>Melhores hospedagens</h5>
+              </div>
+            </div>
+          </div>
+          <!-- Coluna 3 -->
+          <div class="col">
+            <div class="card-banner shadow h-100 border-0 text-primary-emphasis fw-bold">
+              <div class="card-body py-5 text-center">
+                <p class="h1"><i class="bi bi-bag-plus"></i></p>
+                <h5>Ofertas e Pacotes</h5>
+              </div>
+            </div>
+          </div>
+          <!-- Coluna 4 -->
+          <div class="col">
+            <div class="card-banner shadow h-100 border-0 text-primary-emphasis fw-bold">
+              <div class="card-body py-5 text-center">
+                <p class="h1"><i class="bi bi-coin"></i></p>
+                <h5>Preços acessíveis</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+
+
+
+
+    <!--Seção das ofertas  -->
+    <section id="ofertas" class="py-5">
+      <h2 class="fw-bold text-center">Confira nossas Ofertas!</h2>
+      <p class="text-center text-muted">Quer uma viagem ainda melhor? Disponibilizamos ofertas para você e sua família!</p>
+      <br>
+      <h3 class="fw-semibold py-2 ms-2">Ofertas disponíveis:</h3>
+      <div class="row">
+        <div class="col-lg-4 col-md-6" data-aos="fade-up">
+          <div class="card ofertas border-0">
+            <div class="card"><img class="imgof rounded" src="./image/viagem1.jpg" alt="Rio de Janeiro"></div> 
+          <div class="card p-3 mb-md-3 mb-sm-3 bg-light"><h5 class="card-title">Rio de Janeiro - Copacabana</h5><p class="text-muted">Preço a partir de:</p><strong>R$ 40,<small>00</small></strong><br>
+          <p class="reserva text-center fw-bold my-2">Reservar agora</p></div>
+        </div>
+          </div>
+        <div class="col-lg-4 col-md-6" data-aos="fade-up">
+          <div class="card ofertas border-0">
+            <div class="card"><img class="imgof rounded" src="./image/viagem2.jpg" alt="São Luís"></div>
+          <div class="card p-3 mb-md-3 mb-sm-3 bg-light"><h5 class="card-title">São Luís - Maranhão</h5><p class="text-muted">Preço a partir de:</p><strong>R$ 40,<small>00</small></strong><br>
+          <p class="reserva text-center fw-bold my-2">Reservar agora</p></div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6" data-aos="fade-up">
+          <div class="card ofertas border-0">
+            <div class="card"><img class="imgof rounded" src="./image/viagem3.webp" alt="Cuiabá"></div>
+          <div class="card p-3 mb-md-3 mb-sm-3 bg-light"><h5 class="card-title">Cuiabá - Mato Grosso</h5><p class="text-muted">Preço a partir de:</p><strong>R$ 40,<small>00</small></strong><br>
+          <p class="reserva text-center fw-bold my-2">Reservar agora</p></div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6" data-aos="fade-up">
+          <div class="card ofertas border-0">
+            <div class="card"><img class="imgof rounded" src="./image/viagem4.webp" alt="Palmas"></div>
+          <div class="card p-3 mb-md-3 mb-sm-3 bg-light"><h5 class="card-title">Palmas - Tocantins</h5><p class="text-muted">Preço a partir de:</p><strong>R$ 40,<small>00</small></strong><br>
+          <p class="reserva text-center fw-bold my-2">Reservar agora</p></div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6" data-aos="fade-up">
+          <div class="card ofertas border-0">
+            <div class="card"><img class="imgof rounded" src="./image/viagem5.jpg" alt="Recife"></div>
+          <div class="card p-3 mb-md-3 mb-sm-3 bg-light"><h5 class="card-title">Recife - Pernambuco</h5><p class="text-muted">Preço a partir de:</p><strong>R$ 40,<small>00</small></strong><br>
+          <p class="reserva text-center fw-bold my-2">Reservar agora</p></div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6" data-aos="fade-up">
+          <div class="card ofertas border-0">
+            <div class="card"><img class="imgof rounded" src="./image/viagem6.webp" alt="Maceió"></div>
+          <div class="card p-3 mb-md-3 mb-sm-3 bg-light"><h5 class="card-title">Maceió - Alagoas</h5><p class="text-muted">Preço a partir de:</p><strong>R$ 40,<small>00</small></strong><br>
+          <p class="reserva text-center fw-bold my-2">Reservar agora</p></div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6" data-aos="fade-up">
+          <div class="card ofertas border-0">
+            <div class="card"><img class="imgof rounded" src="./image/viagem7.webp" alt="Palmas"></div>
+          <div class="card p-3 mb-md-3 mb-sm-3 bg-light"><h5 class="card-title">Belo Horizonte - Minas Gerais</h5><p class="text-muted">Preço a partir de:</p><strong>R$ 40,<small>00</small></strong><br>
+          <p class="reserva text-center fw-bold my-2">Reservar agora</p></div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6" data-aos="fade-up">
+          <div class="card ofertas border-0">
+            <div class="card"><img class="imgof rounded" src="./image/viagem8.jpg" alt="Vitória"></div>
+          <div class="card p-3 mb-md-3 mb-sm-3 bg-light"><h5 class="card-title">Vitória - Espírito Santo</h5><p class="text-muted">Preço a partir de:</p><strong>R$ 40,<small>00</small></strong><br>
+          <p class="reserva text-center fw-bold my-2">Reservar agora</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de pacotes -->
+     <section id="pacotes" data-aos="fade-down">
+      <h2 class="fw-bold text-center">Pacotes</h2>
+      <p class="text-center text-muted">Agora a LEVART disponibiliza pacotes de viagem! É só esolher o que mais combina com você, divirta-se!</p>
+      <br>
+      <h3 class="fw-semibold py-2 ms-2">Aproveite nossos pacotes!</h3>
+      <div class="row" data-aos="fade-up">
+        <div class="col-lg-4">
+          <div class="card bg-danger-subtle">
+            <div class="card-body"><div class="card-title">Pacote de Verão</div></div>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="card bg-info-subtle">
+            <div class="card-body"><div class="card-title">Viagem + Hospedagem</div></div>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="card bg-success-subtle">
+            <div class="card-body"><div class="card-title">Aventura com o seu pet</div></div>
+          </div>
+        </div>
+      </div>
+     </section>
+
+     <!-- Seção de contato -->
+      <section id="contato">
+      </section>
+  </main>
+
+
+
+
+
+  <!-- Footer da página -->
+  <footer id="footer" class="footer py-5"> 
+    <div class="container text-center">
+      <a class="navbar-brand fw-bolder text-white" style="cursor: default;">LEVART<img class="logotipo-menu2"
+          src="./image/plane_icon.png" alt="Logotipo"></a> <br>
+      <div class="copyright">
+        <span>&copy;<strong>2026 LEVART</strong> _&nbsp; Agência de viagens&nbsp;_&nbsp;Projeto Auditório</span>
+      </div>
+    </div>
+  </footer>
+  <button id="scroll-top" class="btn btn-outline-dark scroll-top d-none
+      position-fixed bottom-0 end-0 mb-4 me-4 rounded-circle"><i class="bi bi-arrow-up"></i></button>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Código do AOS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+  <script src="./js/app..js"></script>
+</body>
+
+</html>
