@@ -95,3 +95,8 @@ h4 .offcanvas{
         color: #fff;
 
 }
+#introducao .card-banner:hover{
+        cursor: default;
+        background-color: rgba(25, 25, 175, 0.838);
+
+}
